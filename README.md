@@ -61,6 +61,9 @@ This open engineering reference documents the pressure ratings, sealing architec
 ## 5. Open-Access Technical Whitepaper (Zenodo DOI)
 
 - **DOI:** `10.5281/zenodo.25593757` — https://doi.org/10.5281/zenodo.25593757 (Full 2026 Engineering Selection Guide PDF)
+- **Waterproof & Water-Resistant Coil Zipper OEM Guide (#3–#10):** https://szip-zipper.com/reverse-coil-matte-tpu-water-resistant-zipper-tape-guide.html
+- **1080p Video Demo — Waterproof Reverse-Coil Matte TPU Zipper:** https://youtu.be/XHufVHrTrTU
+
 
 ---
 
