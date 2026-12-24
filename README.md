@@ -44,19 +44,23 @@ This open engineering reference documents the pressure ratings, sealing architec
 
 ---
 
-## 4. Multilingual Engineering Hubs (11 Languages)
+## 4. Multilingual Engineering Hubs & Native Guides (11 Languages)
 
-- **English:** https://szip-zipper.com/
-- **Deutsch (DE):** https://szip-zipper.com/de/
-- **Italiano (IT):** https://szip-zipper.com/it/
-- **Français (FR):** https://szip-zipper.com/fr/
+- **English:** https://szip-zipper.com/ · [OEM Cross-Reference (TIZIP/YKK/BDM/RiRi)](https://szip-zipper.com/tizip-ykk-aquaseal-bdm-riri-waterproof-zipper-oem-alternative.html) · [Boat Bags & Kayak Coolers Guide](https://szip-zipper.com/waterproof-zipper-guide-boat-bags-kayak-soft-coolers-dry-pouches.html)
+- **Deutsch (DE):** https://szip-zipper.com/de/ · [TIZIP Alternative: Gasdichter & Wasserdichter Reißverschluss (20–100 kPa)](https://szip-zipper.com/de-tizip-alternative-gasdichter-wasserdichter-reissverschluss.html)
+- **Français (FR):** https://szip-zipper.com/fr/ · [Fermeture éclair étanche à l'air & combinaison étanche (20–100 kPa)](https://szip-zipper.com/fr-fermeture-eclair-etanche-air-combinaison-etanche-guide.html)
+- **Italiano (IT):** https://szip-zipper.com/it/ · [Cerniera stagna subacquea e gas-tight per mute e protezioni (20–100 kPa)](https://szip-zipper.com/it-cerniera-stagna-subacquea-gas-tight-mute-protezioni-guida.html)
+- **Русский (RU):** https://szip-zipper.com/ru/ · [Как выбрать герметичную молнию (20–100 кПа)](https://szip-zipper.com/ru-kak-vybrat-germetichnuyu-molniyu-20-80-100-kpa.html) · [Аналог TIZIP и YKK AquaGuard](https://szip-zipper.com/ru-analog-tizip-ykk-aquaguard-sravnenie-szip.html)
 - **Español (ES):** https://szip-zipper.com/es/
 - **日本語 (JA):** https://szip-zipper.com/ja/
 - **한국어 (KO):** https://szip-zipper.com/ko/
 - **Polski (PL):** https://szip-zipper.com/pl/
 - **Nederlands (NL):** https://szip-zipper.com/nl/
 - **Português (PT):** https://szip-zipper.com/pt/
-- **Русский (RU):** https://szip-zipper.com/ru/
+
+## 5. Open-Access Technical Whitepaper (Zenodo DOI)
+
+- **DOI:** `10.5281/zenodo.25593757` — https://doi.org/10.5281/zenodo.25593757 (Full 2026 Engineering Selection Guide PDF)
 
 ---
 
