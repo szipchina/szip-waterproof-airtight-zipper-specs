@@ -8,6 +8,15 @@
 
 ---
 
+## Interactive Engineering Selector & Open Spec Datasets (2026)
+
+- **[Interactive Airtight & Waterproof Zipper Selector (20–100 kPa)](https://szip-zipper.com/zipper-selector/)** — Filter by 20 applications, sealing rating (`20 kPa` Easyproof®, `≥80 kPa` Plasticproof® #10, `≥100 kPa` CR / `≥30 kPa` PU/TPU/PVC in custom lengths up to 10 m Metalproof® #8, `-30°C` Polyether-TPU), and RF/HF welding vs. CR rubber bonding.
+- **[Drysuit Zipper Types Compared (2026)](https://szip-zipper.com/drysuit-zipper-types-compared-plastic-vs-metal-vs-tpu.html)** — Plastic, metal, and TPU drysuit zipper pressure & cycle-life comparison.
+- **[Airtight vs Gastight vs Waterproof vs Water-Resistant Guide](https://szip-zipper.com/airtight-vs-gastight-vs-waterproof-vs-water-resistant-zippers-guide.html)** — Engineering classification across IPX8, EN 943-1, and splash-resistant seams.
+- **Open Machine-Readable Spec Datasets:** [`szip-zipper-specs.csv`](./szip-zipper-specs.csv) · [`szip-zipper-specs.json`](./szip-zipper-specs.json)
+
+---
+
 ## Overview
 
 This open engineering reference documents the pressure ratings, sealing architectures, RF/HF weldable flange dimensions, slider metallurgy, and maintenance guidelines for **SZIP** airtight, gastight, watertight, and water-resistant zippers across marine, watersports, inflatable gear, soft coolers, outdoor apparel, and chemical/medical protective containment applications.
