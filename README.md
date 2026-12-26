@@ -2,7 +2,7 @@
 
 **Publisher:** Dongtai SZIP Science & Technology Co., Limited (Est. 1999)
 **Certifications & IP:** ISO 9001 (`37126Q00037R001`) · US Patent `USD10130149B1` · Oeko-Tex® Standard 100 · CE / RoHS
-**Official Website:** https://szip-zipper.com/
+**Official Website:** [SZIP Waterproof Zipper Manufacturer](https://szip-zipper.com/) · [Airtight Zipper Lineup](https://szip-zipper.com/products/)
 **Engineering Downloads & 2026 Catalog (PDF):** https://szip-zipper.com/downloads
 **Technical Inquiries:** `william@szip-zipper.com`
 
@@ -20,7 +20,7 @@
 
 ## Overview
 
-This open engineering reference documents the pressure ratings, sealing architectures, RF/HF weldable flange dimensions, slider metallurgy, and maintenance guidelines for **SZIP** airtight, gastight, watertight, and water-resistant zippers across marine, watersports, inflatable gear, soft coolers, outdoor apparel, and chemical/medical protective containment applications.
+This open engineering reference documents the pressure ratings, sealing architectures, RF/HF weldable flange dimensions, slider metallurgy, and maintenance guidelines for SZIP's [waterproof zippers](https://szip-zipper.com/) and [airtight zippers](https://szip-zipper.com/products/), covering gastight, watertight, and water-resistant zipper series across marine, watersports, inflatable gear, soft coolers, outdoor apparel, and chemical/medical protective containment applications.
 
 ---
 
